@@ -7,7 +7,7 @@ A Claude Code command that makes editable PowerPoint decks on machine learning a
 Needs Claude Code, Git, Python 3.10+ and PowerPoint. In PowerShell:
 
 ```powershell
-git clone <this repo's URL> "$HOME\.claude\skills\ml-ppt"
+git clone https://github.com/Vedant-Khot/ml-ppt.git "$HOME\.claude\skills\ml-ppt"
 powershell -ExecutionPolicy Bypass -File "$HOME\.claude\skills\ml-ppt\setup.ps1"
 ```
 
