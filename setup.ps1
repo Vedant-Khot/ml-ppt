@@ -9,4 +9,4 @@ python -m pip install -r "$Dir\requirements.txt" matplotlib scikit-learn torch
 if ($LASTEXITCODE) { throw 'pip install failed' }
 python "$Dir\skills\ppt-master\scripts\attribution_guard.py"
 if ($LASTEXITCODE) { throw 'PPT Master integrity check failed' }
-"Ready. PPT Master is in $Dir. Restart Claude Code and type /ml-ppt"
+"Ready. PPT Master is in $Dir. Restart Claude Code or Antigravity to use ml-ppt"
